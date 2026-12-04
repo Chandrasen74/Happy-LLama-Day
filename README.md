@@ -3,7 +3,14 @@
 **Live demo:** https://chandrasen74.github.io/Happy-LLama-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-LLama-Day
 
+![Demo GIF of Happy-LLama-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-LLama-Day](screenshot.png)
+
+</details>
 
 ## Overview
 `Happy-LLama-Day` is a HTML/CSS/JavaScript project.
@@ -37,6 +44,8 @@ python -m http.server 8000
 ## Repository structure (top-level/sample)
 - `44479171-removebg-preview.png`
 - `README.md`
+- `assets/` (local llama textures used by the WebGL planes)
+- `demo.gif`
 - `index.html`
 - `screenshot.png`
 - `script.js`
@@ -44,6 +53,8 @@ python -m http.server 8000
 
 ## Status
 Documented with screenshot, language/stack details, and setup instructions as part of a profile-wide README update.
+
+The scene is a Three.js grid of textured planes whose parallax motion follows the pointer while dragging. The tile images are local files under `assets/`, derived from the repository's own llama artwork, so the demo renders offline and on GitHub Pages without relying on external image hosts.
 
 ## License
 
